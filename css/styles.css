@@ -10150,9 +10150,9 @@ h6 {
   }
 }
 
-/* Compact, responsive Revv walkthrough. */
+/* Responsive Revv walkthrough. */
 body.page-using-revv .video-panel {
-  max-width: 608px;
+  max-width: 851.2px;
   box-sizing: border-box;
 }
 
@@ -10163,4 +10163,26 @@ body.page-using-revv .video-frame iframe {
 body.page-using-revv .revv-video-note {
   margin: 16px auto 0;
   text-align: center;
+}
+
+body.page-using-revv .revv-intro {
+  max-width: 851.2px;
+  margin: 0 auto 28px;
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  line-height: 1.6;
+  text-align: center;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+body.page-using-revv .revv-intro a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+body.page-using-revv .revv-intro a:focus-visible,
+body.page-using-revv .video-frame iframe:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 4px;
 }
