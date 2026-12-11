@@ -87,12 +87,13 @@
     href: "/resources",
     label: "Resources",
     className: "resources-dropdown",
-    pages: new Set(["resources", "blog", "education", "commonadas"]),
+    pages: new Set(["resources", "blog", "education", "commonadas", "using-revv"]),
     links: [
       { href: "/resources", label: "FAQ" },
       { href: "/blog", label: "Blog" },
       { href: "/education", label: "Education" },
       { href: "/commonadas", label: "Common ADAS Calibrations" },
+      { href: "/using-revv", label: "Using Revv" },
     ],
   });
 

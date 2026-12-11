@@ -10149,3 +10149,18 @@ h6 {
     padding: 20px 14px;
   }
 }
+
+/* Compact, responsive Revv walkthrough. */
+body.page-using-revv .video-panel {
+  max-width: 608px;
+  box-sizing: border-box;
+}
+
+body.page-using-revv .video-frame iframe {
+  border: 0;
+}
+
+body.page-using-revv .revv-video-note {
+  margin: 16px auto 0;
+  text-align: center;
+}

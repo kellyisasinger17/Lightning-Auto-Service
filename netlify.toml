@@ -150,3 +150,9 @@
   to = "/resources"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/using-revv.html"
+  to = "/using-revv"
+  status = 301
+  force = true
