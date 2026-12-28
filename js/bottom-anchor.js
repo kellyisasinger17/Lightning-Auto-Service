@@ -62,7 +62,7 @@
       </div>
 
       <div class="bottom-anchor__first-responder">
-        <img src="assets/images/First Responder Logo.png" alt="First Responder logo">
+        <img src="assets/images/First Responder Logo.png" alt="First Responder logo" width="500" height="500">
         <span>First Responder-Owned</span>
       </div>
     </div>

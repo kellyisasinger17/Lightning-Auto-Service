@@ -165,6 +165,11 @@
     };
 
     carousels.set(root, { destroy });
+    // Re-measure after fonts load and whenever the card width changes.
+    if (document.fonts) document.fonts.ready.then(setHeight);
+    const resizeObserver = new ResizeObserver(setHeight);
+    resizeObserver.observe(root);
+    listeners.push(() => resizeObserver.disconnect());
     setHeight();
     render(false);
     schedule();
