@@ -10495,12 +10495,24 @@ body[class] :is(.cta-button, .submit-button, .guidebook-download-button, .guideb
   color: #000000;
 }
 
-.page-john .profile-image {
-  width: min(100%, 200px);
-  max-height: 200px;
-  aspect-ratio: 1 / 1;
-  align-self: start;
-  justify-self: center;
+@media (min-width: 1121px) {
+  .page-john .profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .page-john .profile-image {
+    position: relative;
+    width: 100%;
+  }
+
+  .page-john .profile-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }
 
 form label:has(input:is([type="checkbox"], [type="radio"])) {
