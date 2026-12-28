@@ -812,6 +812,10 @@
       transition: transform 220ms ease, filter 220ms ease;
     }
 
+    .person-card.john img {
+      filter: none;
+    }
+
     .person-card.chris img {
       filter: grayscale(0.2) sepia(0.15) hue-rotate(285deg) saturate(1.4) opacity(0.7);
     }
@@ -10489,6 +10493,14 @@ body[class] .topbar,
 body[class] .topbar .top-icon,
 body[class] :is(.cta-button, .submit-button, .guidebook-download-button, .guidebook-cta) {
   color: #000000;
+}
+
+.page-john .profile-image {
+  width: min(100%, 200px);
+  max-height: 200px;
+  aspect-ratio: 1 / 1;
+  align-self: start;
+  justify-self: center;
 }
 
 form label:has(input:is([type="checkbox"], [type="radio"])) {
