@@ -19,6 +19,19 @@
 
 # Enforce extensionless public URLs. `force` is required because the source
 # `.html` files also exist in the publish directory.
+# Temporarily deactivate the holiday T-shirt page; keep its source for reactivation.
+[[redirects]]
+  from = "/tshirts"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/tshirts.html"
+  to = "/"
+  status = 302
+  force = true
+
 [[redirects]]
   from = "/index.html"
   to = "/"
